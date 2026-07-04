@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Christian//Tour de France 2026 Kigali Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tour de France 2026 - Kigali Time
+X-WR-TIMEZONE:Africa/Kigali
+BEGIN:VTIMEZONE
+TZID:Africa/Kigali
+X-LIC-LOCATION:Africa/Kigali
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0200
+TZNAME:CAT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tourdefrance2026-stage1@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 1: Barcelona → Barcelona
+DTSTART;TZID=Africa/Kigali:20260704T170500
+DTEND;TZID=Africa/Kigali:20260704T191600
+LOCATION:Barcelona → Barcelona
+DESCRIPTION:Team time trial stage. Route: Barcelona → Barcelona. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 1: Barcelona → Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage2@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 2: Tarragona → Barcelona
+DTSTART;TZID=Africa/Kigali:20260705T134500
+DTEND;TZID=Africa/Kigali:20260705T172600
+LOCATION:Tarragona → Barcelona
+DESCRIPTION:Hilly stage. Route: Tarragona → Barcelona. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 2: Tarragona → Barcelona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage3@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 3: Granollers → Les Angles
+DTSTART;TZID=Africa/Kigali:20260706T121000
+DTEND;TZID=Africa/Kigali:20260706T165400
+LOCATION:Granollers → Les Angles
+DESCRIPTION:Mountains stage. Route: Granollers → Les Angles. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 3: Granollers → Les Angles
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage4@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 4: Carcassonne → Foix
+DTSTART;TZID=Africa/Kigali:20260707T131000
+DTEND;TZID=Africa/Kigali:20260707T172300
+LOCATION:Carcassonne → Foix
+DESCRIPTION:Hilly stage. Route: Carcassonne → Foix. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 4: Carcassonne → Foix
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage5@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 5: Lannemezan → Pau
+DTSTART;TZID=Africa/Kigali:20260708T140500
+DTEND;TZID=Africa/Kigali:20260708T173700
+LOCATION:Lannemezan → Pau
+DESCRIPTION:Flat stage. Route: Lannemezan → Pau. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 5: Lannemezan → Pau
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage6@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 6: Pau → Gavarnie-Gèdre
+DTSTART;TZID=Africa/Kigali:20260709T122500
+DTEND;TZID=Africa/Kigali:20260709T172900
+LOCATION:Pau → Gavarnie-Gèdre
+DESCRIPTION:Mountains stage. Route: Pau → Gavarnie-Gèdre. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 6: Pau → Gavarnie-Gèdre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage7@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 7: Hagetmau → Bordeaux
+DTSTART;TZID=Africa/Kigali:20260710T131500
+DTEND;TZID=Africa/Kigali:20260710T171300
+LOCATION:Hagetmau → Bordeaux
+DESCRIPTION:Flat stage. Route: Hagetmau → Bordeaux. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 7: Hagetmau → Bordeaux
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage8@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 8: Périgueux → Bergerac
+DTSTART;TZID=Africa/Kigali:20260711T131500
+DTEND;TZID=Africa/Kigali:20260711T172000
+LOCATION:Périgueux → Bergerac
+DESCRIPTION:Flat stage. Route: Périgueux → Bergerac. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 8: Périgueux → Bergerac
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage9@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 9: Malemort → Ussel
+DTSTART;TZID=Africa/Kigali:20260712T133500
+DTEND;TZID=Africa/Kigali:20260712T174700
+LOCATION:Malemort → Ussel
+DESCRIPTION:Hilly stage. Route: Malemort → Ussel. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 9: Malemort → Ussel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage10@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Rest Day 1
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+LOCATION:Cantal
+DESCRIPTION:Rest day - Cantal (Kigali time)
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage11@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 10: Aurillac → Le Lioran
+DTSTART;TZID=Africa/Kigali:20260714T131000
+DTEND;TZID=Africa/Kigali:20260714T171200
+LOCATION:Aurillac → Le Lioran
+DESCRIPTION:Mountains stage. Route: Aurillac → Le Lioran. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 10: Aurillac → Le Lioran
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage12@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 11: Vichy → Nevers
+DTSTART;TZID=Africa/Kigali:20260715T135000
+DTEND;TZID=Africa/Kigali:20260715T173100
+LOCATION:Vichy → Nevers
+DESCRIPTION:Flat stage. Route: Vichy → Nevers. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 11: Vichy → Nevers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage13@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 12: Magny-Cours → Chalon-sur-Saône
+DTSTART;TZID=Africa/Kigali:20260716T133000
+DTEND;TZID=Africa/Kigali:20260716T172900
+LOCATION:Magny-Cours → Chalon-sur-Saône
+DESCRIPTION:Flat stage. Route: Magny-Cours → Chalon-sur-Saône. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 12: Magny-Cours → Chalon-sur-Saône
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage14@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 13: Dole → Belfort
+DTSTART;TZID=Africa/Kigali:20260717T130000
+DTEND;TZID=Africa/Kigali:20260717T174600
+LOCATION:Dole → Belfort
+DESCRIPTION:Hilly stage. Route: Dole → Belfort. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 13: Dole → Belfort
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage15@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 14: Mulhouse → Le Markstein
+DTSTART;TZID=Africa/Kigali:20260718T131000
+DTEND;TZID=Africa/Kigali:20260718T172400
+LOCATION:Mulhouse → Le Markstein
+DESCRIPTION:Mountains stage. Route: Mulhouse → Le Markstein. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 14: Mulhouse → Le Markstein
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage16@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 15: Champagnole → Plateau de Solaison
+DTSTART;TZID=Africa/Kigali:20260719T131000
+DTEND;TZID=Africa/Kigali:20260719T174100
+LOCATION:Champagnole → Plateau de Solaison
+DESCRIPTION:Mountains stage. Route: Champagnole → Plateau de Solaison. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 15: Champagnole → Plateau de Solaison
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage17@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Rest Day 2
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+LOCATION:Haute-Savoie
+DESCRIPTION:Rest day - Haute-Savoie (Kigali time)
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage18@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 16: Évian-les-Bains → Thonon-les-Bains
+DTSTART;TZID=Africa/Kigali:20260721T130000
+DTEND;TZID=Africa/Kigali:20260721T175000
+LOCATION:Évian-les-Bains → Thonon-les-Bains
+DESCRIPTION:Individual time trial stage. Route: Évian-les-Bains → Thonon-les-Bains. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 16: Évian-les-Bains → Thonon-les-Bains
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage19@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 17: Chambéry → Voiron
+DTSTART;TZID=Africa/Kigali:20260722T132000
+DTEND;TZID=Africa/Kigali:20260722T171800
+LOCATION:Chambéry → Voiron
+DESCRIPTION:Flat stage. Route: Chambéry → Voiron. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 17: Chambéry → Voiron
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage20@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 18: Voiron → Orcières-Merlette
+DTSTART;TZID=Africa/Kigali:20260723T123500
+DTEND;TZID=Africa/Kigali:20260723T171200
+LOCATION:Voiron → Orcières-Merlette
+DESCRIPTION:Mountains stage. Route: Voiron → Orcières-Merlette. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 18: Voiron → Orcières-Merlette
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage21@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 19: Gap → Alpe d’Huez
+DTSTART;TZID=Africa/Kigali:20260724T140000
+DTEND;TZID=Africa/Kigali:20260724T172400
+LOCATION:Gap → Alpe d’Huez
+DESCRIPTION:Mountains stage. Route: Gap → Alpe d’Huez. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 19: Gap → Alpe d’Huez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage22@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 20: Le Bourg-d’Oisans → Alpe d’Huez
+DTSTART;TZID=Africa/Kigali:20260725T112000
+DTEND;TZID=Africa/Kigali:20260725T161100
+LOCATION:Le Bourg-d’Oisans → Alpe d’Huez
+DESCRIPTION:Mountains stage. Route: Le Bourg-d’Oisans → Alpe d’Huez. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 20: Le Bourg-d’Oisans → Alpe d’Huez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tourdefrance2026-stage23@christian-calendar
+DTSTAMP:20260704T133536Z
+SUMMARY:Tour de France 2026 - Stage 21: Thoiry → Paris Champs-Élysées
+DTSTART;TZID=Africa/Kigali:20260726T161500
+DTEND;TZID=Africa/Kigali:20260726T193000
+LOCATION:Thoiry → Paris Champs-Élysées
+DESCRIPTION:Flat stage. Route: Thoiry → Paris Champs-Élysées. Times shown in Kigali time (Africa/Kigali\, UTC+2).
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Tour de France 2026 - Stage 21: Thoiry → Paris Champs-Élysées
+END:VALARM
+END:VEVENT
+END:VCALENDAR
